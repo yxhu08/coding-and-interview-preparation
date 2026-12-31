@@ -1,4 +1,4 @@
-# Problem 01: First Non-Repeating Character in a String
+# Problem 12: First Non-Repeating Character in a String
 
 **Topic:** Strings | **Language:** C++ | **Difficulty:** Easy
 
