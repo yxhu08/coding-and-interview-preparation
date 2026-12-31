@@ -1,4 +1,4 @@
-# Problem 01: Rotate Array by K Positions
+# Problem 11: Rotate Array by K Positions
 
 **Topic:** Arrays | **Language:** C++ | **Difficulty:** Easy
 
